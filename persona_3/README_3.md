@@ -11,6 +11,7 @@ Mediante el álgebra matricial sabemos que el orden importa ya que la multiplica
 
 Matriz final en la secuencia A:
 ![matriz secuencia A](./GIFs/3A.png)
+
 Matriz final en la secuencia B:
 ![matriz secuencia B](./GIFs/3B.png)
 
