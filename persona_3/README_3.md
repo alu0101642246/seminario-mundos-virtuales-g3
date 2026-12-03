@@ -78,3 +78,82 @@ Para poder hacer esta operación desde un script podemos hacer lo siguiente:
 
 
 16. Explicita la matriz de transformación de modelo (M) 4×4 correspondiente a un objeto cuyo `Transform` en el Inspector indica: `Position (3, 1, 1)`, `Rotation (0, 0, 0)` y `Scale (2, 2, 2)`. Realiza la multiplicación matricial sobre el punto local `P=(0.5,0.5,0.5)` para obtener sus coordenadas en el espacio de mundo.
+
+Matrices de transformaciones:
+
+$$
+T = \begin{pmatrix}
+1 & 0 & 0 & 3 \\
+0 & 1 & 0 & 1 \\
+0 & 0 & 1 & 1 \\
+0 & 0 & 0 & 1
+\end{pmatrix}, \qquad
+R = \begin{pmatrix}
+1 & 0 & 0 & 0 \\
+0 & 1 & 0 & 0 \\
+0 & 0 & 1 & 0 \\
+0 & 0 & 0 & 1
+\end{pmatrix}, \qquad
+S = \begin{pmatrix}
+2 & 0 & 0 & 0 \\
+0 & 2 & 0 & 0 \\
+0 & 0 & 2 & 0 \\
+0 & 0 & 0 & 1
+\end{pmatrix}
+$$
+
+Matriz de transformación final:
+
+$$
+M = T \cdot R \cdot S =
+\begin{pmatrix}
+1 & 0 & 0 & 3 \\
+0 & 1 & 0 & 1 \\
+0 & 0 & 1 & 1 \\
+0 & 0 & 0 & 1
+\end{pmatrix}
+\begin{pmatrix}
+1 & 0 & 0 & 0 \\
+0 & 1 & 0 & 0 \\
+0 & 0 & 1 & 0 \\
+0 & 0 & 0 & 1
+\end{pmatrix}
+\begin{pmatrix}
+2 & 0 & 0 & 0 \\
+0 & 2 & 0 & 0 \\
+0 & 0 & 2 & 0 \\
+0 & 0 & 0 & 1
+\end{pmatrix}
+=
+\begin{pmatrix}
+2 & 0 & 0 & 3 \\
+0 & 2 & 0 & 1 \\
+0 & 0 & 2 & 1 \\
+0 & 0 & 0 & 1
+\end{pmatrix}
+$$
+
+Multiplicación matricial:
+
+$$
+P_{\text{mundo}} = M \cdot P = \begin{pmatrix}
+2 & 0 & 0 & 3 \\
+0 & 2 & 0 & 1 \\
+0 & 0 & 2 & 1 \\
+0 & 0 & 0 & 1
+\end{pmatrix}
+\begin{pmatrix}
+0.5 \\
+0.5 \\
+0.5 \\
+1
+\end{pmatrix}
+= \begin{pmatrix}
+4 \\
+2 \\
+2 \\
+1
+\end{pmatrix}
+$$
+
+Por tanto, las coordenadas del punto en el espacio de mundo son (4, 2, 2).
