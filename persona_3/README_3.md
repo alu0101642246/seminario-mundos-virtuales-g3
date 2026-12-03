@@ -105,7 +105,7 @@ $$
 
 Matriz de transformación final:
 
-$$
+```math
 M = T \cdot R \cdot S =
 \begin{pmatrix}
 1 & 0 & 0 & 3 \\
@@ -132,7 +132,7 @@ M = T \cdot R \cdot S =
 0 & 0 & 2 & 1 \\
 0 & 0 & 0 & 1
 \end{pmatrix}
-$$
+```
 
 Multiplicación matricial:
 
