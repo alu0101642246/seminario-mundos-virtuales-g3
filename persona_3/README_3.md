@@ -42,5 +42,39 @@ Como se ve en la escena:
 ![ej 6 b](./GIFs/Ejercicio6B.png)
 
 7. ¿Cómo puedes modificar por código el ángulo de visión de la cámara en proyección en perspectiva? ¿Qué efecto visual produce disminuir significativamente dicho ángulo compensándolo con el alejamiento físico de la cámara respecto al objeto (efecto Dolly Zoom)?
+
+- Para modificar por código el ángulo de visión de la cámara en proyección en perspectiva utilizamos la propiedad ```fieldOfView``` de la clase ```Camera```.
+
+Ejemplo:
+```csharp
+    private Camera camara;
+
+    void Start()
+    {
+        camara = GetComponent<Camera>();
+        camara.fieldOfView = 30f;
+    }
+```
+
+- El objeto se verá del mismo tamaño durante toda la secuencia mientras que el fondo se verá acercándose y volviéndose más grande.
+
 8. Es correcta la siguiente afirmación: *"Para realizar la proyección al espacio 2D, en el inspector de la cámara, cambiaremos el valor de projection, asignándole el valor de orthographic"*. Indicar cómo se realiza esta misma operación desde un script en C#.
+
+La afirmación es correcta.
+
+![ej 8](./GIFs/Ejercicio8.png)
+
+Para poder hacer esta operación desde un script podemos hacer lo siguiente:
+```csharp
+    private Camera camara;
+
+    void Start()
+    {
+        camara = GetComponent<Camera>();
+        // Activar la proyección ortográfica
+        camara.orthographic = true;
+    }
+```
+
+
 16. Explicita la matriz de transformación de modelo (M) 4×4 correspondiente a un objeto cuyo `Transform` en el Inspector indica: `Position (3, 1, 1)`, `Rotation (0, 0, 0)` y `Scale (2, 2, 2)`. Realiza la multiplicación matricial sobre el punto local `P=(0.5,0.5,0.5)` para obtener sus coordenadas en el espacio de mundo.

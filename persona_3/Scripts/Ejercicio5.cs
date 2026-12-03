@@ -2,14 +2,14 @@ using UnityEngine;
 
 public class Ejercicio5 : MonoBehaviour
 {
-    public Camera camara;
+    private Camera camara;
     public float planoCercano = 4.5f;
 
     GameObject esfera;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        camara = Camera.main;
+        camara = GetComponent<Camera>();
         esfera = GameObject.FindWithTag("Esfera");
         camara.nearClipPlane = planoCercano;
     }
