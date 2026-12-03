@@ -17,7 +17,30 @@ Matriz final en la secuencia B:
 Como ambas matrices no son iguales entre sí podemos concluir en que no se obtendría el mismo resultado en ambos casos.
 
 5. Sitúa una esfera de radio 1 en el campo de visión de la cámara y configura mediante script el volumen de vista (frustum) de modo que quede recortada parcialmente por el plano de corte cercano (*Near Clip Plane*).
+
+Para modificar el valor del plano de corte cercano usamos la propiedad ```nearClipPlane``` de la clase ```Camera```.
+
+Así se ve la escena inicialmente:
+![escena 5](./GIFs/EscenaEj5.png)
+
+Luego de configurar el volumen de vista durante la ejecución esto es lo que ve la cámara:
+![ej 5](./GIFs/Ejercicio5.png)
+
+En la escena quedaría así:
+![ej 5 b](./GIFs/Ejercicio5B.png)
+
+Se puede ver la esfera recortada.
+
 6. Sitúa la esfera de radio 1 en el campo de visión de la cámara y configura mediante script el volumen de vista para que quede completamente fuera de la vista por estar por delante del plano cercano.
+
+Volviendo a modificar el valor del plano de corte cercano conseguimos efectivamente que la esfera quede fuera de la vista.
+
+Vista de la cámara:
+![ej 6](./GIFs/Ejercicio6.png)
+
+Como se ve en la escena:
+![ej 6 b](./GIFs/Ejercicio6B.png)
+
 7. ¿Cómo puedes modificar por código el ángulo de visión de la cámara en proyección en perspectiva? ¿Qué efecto visual produce disminuir significativamente dicho ángulo compensándolo con el alejamiento físico de la cámara respecto al objeto (efecto Dolly Zoom)?
 8. Es correcta la siguiente afirmación: *"Para realizar la proyección al espacio 2D, en el inspector de la cámara, cambiaremos el valor de projection, asignándole el valor de orthographic"*. Indicar cómo se realiza esta misma operación desde un script en C#.
 16. Explicita la matriz de transformación de modelo (M) 4×4 correspondiente a un objeto cuyo `Transform` en el Inspector indica: `Position (3, 1, 1)`, `Rotation (0, 0, 0)` y `Scale (2, 2, 2)`. Realiza la multiplicación matricial sobre el punto local `P=(0.5,0.5,0.5)` para obtener sus coordenadas en el espacio de mundo.
