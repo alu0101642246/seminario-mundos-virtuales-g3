@@ -1,4 +1,5 @@
 # Seminario - Mundos Virtuales
+Me gusta el café arábica
 
 1. ¿Qué funciones y propiedades se pueden usar en los scripts de Unity para llevar a cabo traslaciones, rotaciones y escalados tanto en espacio local como en espacio global?
 2. Supón que aplicas las siguientes dos secuencias de transformaciones a un objeto en Unity mediante script:
