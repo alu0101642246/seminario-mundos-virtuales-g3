@@ -148,7 +148,7 @@ La matriz GPU ajustada se imprime aparte mediante `GL.GetGPUProjectionMatrix`. E
 
 ### Resultados obtenidos
 
-![Ejecucion17](pract3/media/ejer17.gif)
+![Ejecucion17](GIFs/ejer17.gif)
 
 Al ejecutar, la consola debe mostrar las matrices `M`, `V` y `P`, y para cada cubo el vértice local elegido y sus resultados en World, Camera, Clip Space, NDC y pantalla. Los números concretos se copian de la consola de la ejecución final y se pueden añadir aquí:
 
@@ -182,7 +182,7 @@ Se reutiliza `Ejercicios17y19` y el mismo `GraphicsPipelineDebugger.cs`. El scri
 
 Cambia la matriz Model del cubo modificado. La matriz View y la matriz Projection no cambian porque la cámara permanece igual. Al variar Model, también cambian las coordenadas World, Camera, Clip y NDC de los vértices de ese cubo.
 
-![Ejecucion19a](pract3/media/ejer19a.gif)
+![Ejecucion19a](GIFs/ejer19a.gif)
 
 ### Prueba B: rotar la cámara
 
@@ -192,7 +192,7 @@ Cambia la matriz Model del cubo modificado. La matriz View y la matriz Projectio
 
 Cambia la matriz View, ya que el sistema de referencia de la cámara ha cambiado. Las matrices Model de los cubos permanecen iguales si no se modifican sus Transform. La matriz Projection tampoco debería variar si no se cambia ningún parámetro de proyección ni el tamaño del viewport. Los resultados Camera, Clip y NDC de los vértices sí cambian al cambiar View.
 
-![Ejecucion19b](pract3/media/ejer19b.gif)
+![Ejecucion19b](GIFs/ejer19b.gif)
 
 ### Prueba C: cambiar de perspectiva a ortográfica
 
@@ -201,7 +201,7 @@ Cambia la matriz View, ya que el sistema de referencia de la cámara ha cambiado
 
 Cambia la matriz Projection. No tienen por qué cambiar las matrices Model de los cubos ni View si no se ha movido la cámara. En perspectiva, el tamaño aparente depende de la distancia al observador y la coordenada homogénea `w` interviene en la división perspectiva. En ortográfica no se produce esa reducción de tamaño con la distancia, se conservan las dimensiones aparentes.
 
-![Ejecucion19c](pract3/media/ejer19c.gif)
+![Ejecucion19c](GIFs/ejer19c.gif)
 
 ### Tabla de comparación para completar con la ejecución
 
