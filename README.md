@@ -427,14 +427,12 @@ Los resultados muestran cómo las matrices Model, View y Projection trabajan con
 ---
 
 ### 18. Dibuja en un programa de edición gráfica o diagrama el recorrido de las coordenadas de un vértice específico del cubo rojo a lo largo del pipeline gráfico:
-    ```
-    Local→World→Camera/View→Clip Space→NDC→Viewport/Screen
-    ```
 
-    Indica cómo cambia su valor en cada espacio y aplica la transformación manualmente a un punto (por ejemplo, el vértice `(0.5,0.5,0.5)`) registrando los resultados paso a paso.
+`Local→World→Camera/View→Clip Space→NDC→Viewport/Screen`
+
+Indica cómo cambia su valor en cada espacio y aplica la transformación manualmente a un punto, por ejemplo, el vértice `(0.5,0.5,0.5)`, registrando los resultados paso a paso.
 
 ![Recorrido del vértice del cubo rojo por el pipeline gráfico](GIFs/18.png)
-
 
 ### 19. En la escena del ejercicio 17, mueve o rota uno de los cubos y muestra cómo cambian los valores de su matriz de modelo. Rota la cámara y muestra cómo se modifica la matriz de vista. Cambia entre proyección ortográfica y perspectiva en tiempo de ejecución y compara las diferencias numéricas de los elementos de la matriz de proyección.
 
