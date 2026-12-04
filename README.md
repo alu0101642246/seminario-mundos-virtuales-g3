@@ -234,11 +234,14 @@ public class MatrizMVP : MonoBehaviour
 ```
 
 Matriz MVP:
-```
-   1.60307	0.00000	0.00000	0.00000
-   0.00000	1.73205	0.00000	-1.73205
-   0.00000	0.00000	1.00060	9.40582
-   0.00000	0.00000	1.00000	10.00000
+
+```math
+\begin{pmatrix}
+1.60307 & 0.00000 & 0.00000 & 0.00000 \\
+0.00000 & 1.73205 & 0.00000 & -1.73205 \\
+0.00000 & 0.00000 & 1.00060 & 9.40582 \\
+0.00000 & 0.00000 & 1.00000 & 10.00000
+\end{pmatrix}
 ```
 
 ### 15. Aplica una rotación en el `Start` de uno de los objetos de la escena y muestra en la consola o pantalla la matriz de cambio al sistema de referencias mundial resultante.
@@ -260,11 +263,14 @@ public class MatrizMundo : MonoBehaviour
 ```
 
 Matriz de cambio al sistema de referencia mundial:
-```
-   0.00000	0.00000	1.00000	0.00000
-   0.00000	1.00000	0.00000	0.00000
-   -1.00000	0.00000	0.00000	0.00000
-   0.00000	0.00000	0.00000	1.00000
+
+```math
+\begin{pmatrix}
+0.00000 & 0.00000 & 1.00000 & 0.00000 \\
+0.00000 & 1.00000 & 0.00000 & 0.00000 \\
+-1.00000 & 0.00000 & 0.00000 & 0.00000 \\
+0.00000 & 0.00000 & 0.00000 & 1.00000
+\end{pmatrix}
 ```
 
 
@@ -421,7 +427,9 @@ Los resultados muestran cómo las matrices Model, View y Projection trabajan con
 ---
 
 ### 18. Dibuja en un programa de edición gráfica o diagrama el recorrido de las coordenadas de un vértice específico del cubo rojo a lo largo del pipeline gráfico:
-    `Local→World→Camera/View→Clip Space→NDC→Viewport/Screen`
+    ```
+    Local→World→Camera/View→Clip Space→NDC→Viewport/Screen
+    ```
 
     Indica cómo cambia su valor en cada espacio y aplica la transformación manualmente a un punto (por ejemplo, el vértice `(0.5,0.5,0.5)`) registrando los resultados paso a paso.
 
